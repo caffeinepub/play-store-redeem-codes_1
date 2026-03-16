@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Play Store Green-inspired palette */
+    --background: 0.97 0.005 150;
+    --foreground: 0.18 0.01 200;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.01 200;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.01 200;
+    --primary: 0.52 0.17 155;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.93 0.03 155;
+    --secondary-foreground: 0.35 0.1 155;
+    --muted: 0.94 0.01 155;
+    --muted-foreground: 0.5 0.03 200;
+    --accent: 0.9 0.06 155;
+    --accent-foreground: 0.35 0.1 155;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.88 0.02 155;
+    --input: 0.88 0.02 155;
+    --ring: 0.52 0.17 155;
+
+    --chart-1: 0.52 0.17 155;
+    --chart-2: 0.6 0.12 200;
+    --chart-3: 0.75 0.14 84;
+    --chart-4: 0.65 0.22 41;
+    --chart-5: 0.55 0.18 27;
+    --sidebar: 0.97 0.005 150;
+    --sidebar-foreground: 0.18 0.01 200;
+    --sidebar-primary: 0.52 0.17 155;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.93 0.03 155;
+    --sidebar-accent-foreground: 0.35 0.1 155;
+    --sidebar-border: 0.88 0.02 155;
+    --sidebar-ring: 0.52 0.17 155;
+
+    /* Play Store brand colors */
+    --play-green: 0.52 0.17 155;
+    --play-green-light: 0.88 0.1 155;
+    --play-green-dark: 0.38 0.14 155;
+    --play-header-bg: 0.52 0.17 155;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Roboto', 'Plus Jakarta Sans', sans-serif;
+  }
+}
